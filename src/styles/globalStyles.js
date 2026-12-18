@@ -1,16 +1,22 @@
 import { createGlobalStyle } from "styled-components";
 
 const MyGlobalStyles = createGlobalStyle`
+    #root {
+        height:100%;
+        width:100%;
 
+    }
     * {
         margin: 0;
         padding: 0;
         box-sizing: border-box;
-        background-color: black;
+        background-color: white;
     }
 
     body {
-        background-color : blue;
+        height: 100vh;
+        width: 100vw;
+        border: 1px solid black;
     }
 `
 

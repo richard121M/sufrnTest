@@ -1,14 +1,16 @@
-import { Title } from "./style"
-import MYButton from "../../components/Button"
-import AddMateria from "../../components/AddMateria"
+import { MessaStyled, HomeStyled} from "./style"
+import Painel from "../../components/Painel"
+import SearchBarra from "../../components/SearchBarra"
 
 function Home(){
     return(
-        <div>
-            <Title>Test React</Title>
-            <MYButton></MYButton>
-            <AddMateria></AddMateria>
-        </div>
+        <HomeStyled>
+            <header> TESTE </header>
+            <MessaStyled>
+                <Painel></Painel>
+            </MessaStyled>
+            <SearchBarra></SearchBarra>
+        </HomeStyled>
 
     )
 }
