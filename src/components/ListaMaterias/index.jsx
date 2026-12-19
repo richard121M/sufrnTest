@@ -1,4 +1,6 @@
 import { ListaMateriasStyled, ListaStyled, ColunaStyled } from "./style"
+import MateriaModelLista from "../MateriaModelLista"
+
 
 function ListaMaterias(){
     return(
@@ -6,7 +8,11 @@ function ListaMaterias(){
             <ColunaStyled>
                 Materias Do aluno
                 <ListaStyled>
-                    oi
+                    <MateriaModelLista codigo="123123" nome="oioi" cargaHoraria="oioioi"/>
+                    <MateriaModelLista codigo="123123" nome="oioi" cargaHoraria="oioioi"/>
+                    <MateriaModelLista codigo="123123" nome="oioi" cargaHoraria="oioioi"/>
+                    <MateriaModelLista codigo="123123" nome="oioi" cargaHoraria="oioioi"/>
+                    <MateriaModelLista codigo="123123" nome="oioi" cargaHoraria="oioioi"/>
                 </ListaStyled>
             </ColunaStyled>
             <ColunaStyled>

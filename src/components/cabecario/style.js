@@ -6,5 +6,4 @@ export const CabecarioStyled = styled.header `
     display: flex;
     justify-content: space-evenly;
     padding: 12px 200px 12px 220px;
-    widht: 300px;   
 `
