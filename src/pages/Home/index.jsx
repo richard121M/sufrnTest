@@ -1,13 +1,17 @@
 import { MessaStyled, HomeStyled} from "./style"
 import Painel from "../../components/Painel"
 import SearchBarra from "../../components/SearchBarra"
-
+import Cabecario from "../../components/cabecario"
+import ListaMaterias from "../../components/ListaMaterias"
 function Home(){
     return(
         <HomeStyled>
-            <header> TESTE </header>
+            <Cabecario></Cabecario>
             <MessaStyled>
-                <Painel></Painel>
+                <Painel>
+                    <ListaMaterias> 
+                    </ListaMaterias>
+                </Painel>
             </MessaStyled>
             <SearchBarra></SearchBarra>
         </HomeStyled>

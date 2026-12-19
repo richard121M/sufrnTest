@@ -1,11 +1,14 @@
-import { SearchBarraStyled } from "./style"
+import { SearchBarraStyled, FormsInfoStyled } from "./style"
 
 function SearchBarra(){
     return(
             <SearchBarraStyled>
-                <input type="text" name="" id="" placeholder="nome" />
-                <input type="text" name="" id="" placeholder="codigo"/>
-                <input type="text" name="" id="" />
+                <FormsInfoStyled>
+                    <input type="text" name="" id="" placeholder="codigo"/>
+                    <input type="text" name="" id="" placeholder="nome" />
+                </FormsInfoStyled>
+                {/* <input type="text" name="" id="" /> */}
+                <input type="button" value="+" />
             </SearchBarraStyled>
     )
 }

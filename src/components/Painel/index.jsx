@@ -1,8 +1,10 @@
 import { PainelStyled } from "./style"
 
-function Painel(){
+function Painel({children}){
     return(
-            <PainelStyled></PainelStyled>
+            <PainelStyled>
+                {children}
+            </PainelStyled>
     )
 }
 
