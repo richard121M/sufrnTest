@@ -18,15 +18,13 @@ function SearchBarra(){
     return(
             <SpaceSearchBar>
                 <UlSearchBar>
-                    {materiaLista.map((mat) => ( <h2>{mat.codigo} - {mat.nome}</h2> ))}
+                    {materiaLista.map((mat) => ( <p>{mat.codigo} - {mat.nome}</p> ))}
                 </UlSearchBar>
                 <SearchBarraStyled>
                     <FormsInfoStyled>
-                        <input type="text" name="" id="" placeholder="codigo" onChange={(e) => setCodigo(e.target.value)} />
-                        <input type="text" name="" id="" placeholder="nome" onChange={(e) => setNome(e.target.value)} />
+                        <input type="text" name="" id="" placeholder="codigo" onChange={(e) => {setCodigo(e.target.value); handleClick()}} />
+                        <input type="text" name="" id="" placeholder="nome" onChange={(e) => {setNome(e.target.value); handleClick()}} />
                     </FormsInfoStyled>
-                    {/* <input type="text" name="" id="" /> */}
-                    <input type="button" onClick={handleClick}  value="+" />
                 </SearchBarraStyled>
             </SpaceSearchBar>
     )

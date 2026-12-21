@@ -3,10 +3,10 @@ import styled from "styled-components";
 const UlSearchBar =  styled.ul `
     position: fixed;
     display: flex;
+    background-color: rgba(0,0,0,0.2);
     flex-direction: column; /* use row para lista horizontal */
     gap: 4px;       
     bottom: 12%;
-    background-color: pink;
 `
 
 const SpaceSearchBar =  styled.div `
