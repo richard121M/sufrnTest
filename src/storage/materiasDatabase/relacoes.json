@@ -1,0 +1,21 @@
+{
+       "materias" : [
+        {
+        "nome": "MATEMATICA BASICA E MODELAGEM",
+        "codigo": "ECT3101",
+        "cargaHoraria": "60h",
+        "equivalecias": [],
+        "cursos": ["CienTecn","EngMecTr","EngCompu","EngAmbie","EngMecan","EngBioM","EngMater","EngTelec","EngEnerg"],
+        "unidadeAcademica": "Escola de Ciencia e Tecnologia"
+        },
+
+        {
+        "nome": "ÁLGEBRA MATRICIAL E VETORIAL",
+        "codigo": "ECT3102",
+        "cargaHoraria": "60h",
+        "equivalecias": [],
+        "cursos": ["CienTecn","EngMecTr","EngCompu","EngAmbie","EngMecan","EngBioM","EngMater","EngTelec","EngEnerg"],
+        "unidadeAcademica": "Escola de Ciencia e Tecnologia"
+        } 
+    ]    
+}
