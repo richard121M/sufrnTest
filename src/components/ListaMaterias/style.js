@@ -16,8 +16,12 @@ const ColunaStyled = styled.div `
 `
 const ListaStyled = styled.div `
     background-color: gray;
-    height: 120%;
-    display: block;
+    height: 100%;
+    /* flex: 1; */
+    min-height: 0; /* essencial para o scroll funcionar no flex */
+    /* display: block; */
+    overflow-y: scroll;  
+    overflow-x: hidden; 
 `
 
 export {ListaMateriasStyled, ListaStyled, ColunaStyled}

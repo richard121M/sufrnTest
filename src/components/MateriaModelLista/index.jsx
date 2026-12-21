@@ -1,11 +1,17 @@
 import { MateriaModelListaStyled } from "./style"
 
-function MateriaModelLista({codigo, nome, cargaHoraria}){
+
+function MateriaModelLista({id,item, onRemove}){
+
     return(
         <MateriaModelListaStyled>
-            <div>{codigo}</div>
-            <h1>{nome}</h1>
-            <div>{cargaHoraria}</div>
+            <div>{item.codigo}</div>
+            <h1>{item.nome}</h1>
+            <div><h1>{item.CH}</h1>
+                <button type="button" onClick={() => onRemove(id)}>
+                    Remover
+                </button>
+            </div>
         </MateriaModelListaStyled>
     )
 
