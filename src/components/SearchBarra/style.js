@@ -3,27 +3,33 @@ import styled from "styled-components";
 const UlSearchBar =  styled.ul `
     position: fixed;
     display: flex;
-    background-color: rgba(0,0,0,0.2);
+   
     flex-direction: column; /* use row para lista horizontal */
     gap: 4px;       
     bottom: 12%;
 `
 
 const SpaceSearchBar =  styled.div `
-    
-    color: gray;
     display:flex;
     /* align-items: center; */
     justify-content: center;
 
 `
 
-
+const ElementP = styled.p`
+    border: 1px solid black;
+    color: white;
+    cursor: pointer;
+    background-color: rgb(0, 0, 0,0.75);
+    &:hover {
+        background-color: #1d4ed8;
+        transform: translateY(-1px);
+    }
+`
 
 const SearchBarraStyled = styled.div `
-    color: gray;
     display: grid;
-    grid-template-columns: 10fr 1fr;
+    grid-template-columns: 1fr 4fr;
     grid-template-rows: 1fr;
     padding: 8px;
     margin: 10px;
@@ -34,11 +40,10 @@ const SearchBarraStyled = styled.div `
 `
 
  const FormsInfoStyled = styled.div `
-    color: gray;
     display: grid;
     grid-template-columns: 1fr 4fr;
     grid-template-rows: 1fr;
     gap:4px;
     background-color: yellow;
 `
-export {SearchBarraStyled, FormsInfoStyled, SpaceSearchBar, UlSearchBar}
+export {SearchBarraStyled, FormsInfoStyled, SpaceSearchBar, UlSearchBar, ElementP}

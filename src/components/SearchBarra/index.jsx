@@ -1,8 +1,8 @@
-import { SearchBarraStyled, FormsInfoStyled, SpaceSearchBar, UlSearchBar } from "./style"
+import { SearchBarraStyled, FormsInfoStyled, SpaceSearchBar, UlSearchBar,ElementP } from "./style"
 import { filtrarDados } from "../../storage/mainDB";
 import { useState } from "react";
 
-function SearchBarra(){
+function SearchBarra({addFunction}){
 
     const [nome, setNome] = useState('');
     const [codigo, setCodigo] = useState('');
@@ -18,13 +18,11 @@ function SearchBarra(){
     return(
             <SpaceSearchBar>
                 <UlSearchBar>
-                    {materiaLista.map((mat) => ( <p>{mat.codigo} - {mat.nome}</p> ))}
+                    {materiaLista.map((mat) => ( <ElementP onClick={() => addFunction(mat)}>{mat.codigo} - {mat.nome} - {mat.cargaHoraria}</ElementP> ))}
                 </UlSearchBar>
                 <SearchBarraStyled>
-                    <FormsInfoStyled>
                         <input type="text" name="" id="" placeholder="codigo" onChange={(e) => {setCodigo(e.target.value); handleClick()}} />
                         <input type="text" name="" id="" placeholder="nome" onChange={(e) => {setNome(e.target.value); handleClick()}} />
-                    </FormsInfoStyled>
                 </SearchBarraStyled>
             </SpaceSearchBar>
     )
